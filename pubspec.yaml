@@ -1,0 +1,36 @@
+name: object_detection
+description: "Real-time object detection using EfficientDet Lite0 TFLite model."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Camera live feed
+  camera: ^0.10.5+9
+
+  # TensorFlow Lite inference
+  tflite_flutter: ^0.12.0
+
+  # Image processing (resize, rotate, format conversion)
+  image: ^4.1.7
+
+  # Permission handling
+  permission_handler: ^11.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/models/
+    - assets/labels/
